@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\Dell\Documents\andjela\andjela-SIIT---materijali\3. semestar\oop2\lavirint\lavirint\main.cpp(64,45): warning C4101: 'e': unreferenced local variable
+C:\Users\Dell\Documents\andjela\andjela-SIIT---materijali\3. semestar\oop2\lavirint\lavirint\main.cpp(67,41): warning C4101: 'e': unreferenced local variable
+  lavirint.vcxproj -> C:\Users\Dell\Documents\andjela\andjela-SIIT---materijali\3. semestar\oop2\lavirint\x64\Debug\lavirint.exe
